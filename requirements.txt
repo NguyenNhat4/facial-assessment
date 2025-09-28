@@ -1,0 +1,9 @@
+numpy
+pillow
+opencv-python
+python-multipart
+torch
+torchvision
+torchaudio
+ninja
+mediapipe
